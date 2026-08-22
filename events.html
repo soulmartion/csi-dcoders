@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events — CSI × Decoders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" />
+        <div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html" class="nav-active">Events</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="summits.html">Summits</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="contact.html" class="btn-nav-register">Register Now</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="about.html">About</a><a href="events.html">Events</a><a href="domains.html">Domains</a>
+      <a href="summits.html">Summits</a><a href="team.html">Team</a><a href="contact.html">Contact</a>
+      <a href="contact.html" class="mobile-register">Register Now</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg-text">EVENTS</div>
+    <div class="container">
+      <p class="section-eyebrow reveal">// UPCOMING & PAST</p>
+      <h1 class="page-hero-title reveal">Events &amp; <em class="gold">Competitions</em></h1>
+      <p class="page-hero-desc reveal">Hackathons, coding contests, expert workshops, and industry AMAs â€” always something happening at CSI × Decoders.</p>
+    </div>
+  </div>
+
+  <!-- FEATURED EVENT -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">// DON'T MISS THIS</p>
+      <h2 class="section-heading reveal">Featured <em class="gold">Event</em></h2>
+      <div class="featured-event-card reveal">
+        <div class="fec-left">
+          <div class="fec-badge">ðŸ”¥ Featured Â· Hackathon</div>
+          <h2 class="fec-title">HackCSI × Decoders 2025</h2>
+          <p class="fec-desc">36 hours. 500+ hackers. â‚¹2,00,000 in prizes. Build something extraordinary in one weekend. This is the most prestigious hackathon of the year â€” where ideas become products, and products change the world.</p>
+          <div class="fec-meta">
+            <div class="fec-meta-item"><span class="fec-meta-label">Date</span><span class="fec-meta-val">Sep 14â€“15, 2025</span></div>
+            <div class="fec-meta-item"><span class="fec-meta-label">Duration</span><span class="fec-meta-val">36 Hours</span></div>
+            <div class="fec-meta-item"><span class="fec-meta-label">Prize Pool</span><span class="fec-meta-val gold">â‚¹2,00,000</span></div>
+            <div class="fec-meta-item"><span class="fec-meta-label">Participants</span><span class="fec-meta-val">500+</span></div>
+          </div>
+          <div class="fec-actions">
+            <a href="contact.html" class="btn-primary-hero">Register Now</a>
+            <span class="fec-seats">âš¡ Only 47 slots left</span>
+          </div>
+        </div>
+        <div class="fec-right">
+          <div class="fec-countdown-box">
+            <div class="fec-cd-label">Event starts in</div>
+            <div class="countdown-timer" style="justify-content:center">
+              <div class="countdown-unit"><span class="cdt-num" id="cd-days">00</span><span class="cdt-label">Days</span></div>
+              <span class="cdt-sep">:</span>
+              <div class="countdown-unit"><span class="cdt-num" id="cd-hours">00</span><span class="cdt-label">Hours</span></div>
+              <span class="cdt-sep">:</span>
+              <div class="countdown-unit"><span class="cdt-num" id="cd-mins">00</span><span class="cdt-label">Mins</span></div>
+              <span class="cdt-sep">:</span>
+              <div class="countdown-unit"><span class="cdt-num" id="cd-secs">00</span><span class="cdt-label">Secs</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL EVENTS -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <p class="section-eyebrow reveal">// ALL EVENTS</p>
+      <div class="events-filter reveal">
+        <button class="ef-btn active" data-filter="all">All</button>
+        <button class="ef-btn" data-filter="hackathon">Hackathons</button>
+        <button class="ef-btn" data-filter="contest">Contests</button>
+        <button class="ef-btn" data-filter="workshop">Workshops</button>
+        <button class="ef-btn" data-filter="talk">Talks</button>
+      </div>
+      <div class="events-list">
+        <div class="event-row reveal" data-type="hackathon">
+          <div class="er-left"><span class="er-num">01</span><div><h3 class="er-title">HackCSI × Decoders 2025</h3><p class="er-desc">36-hour hackathon. 500+ hackers. Build the future in one weekend.</p></div></div>
+          <div class="er-right"><span class="er-badge hackathon">Hackathon</span><span class="er-date">Sep 14â€“15, 2025</span><span class="er-prize">â‚¹2,00,000</span><a href="contact.html" class="er-cta">Register â†’</a></div>
+        </div>
+        <div class="event-row reveal" data-type="contest">
+          <div class="er-left"><span class="er-num">02</span><div><h3 class="er-title">CodeSprint #12</h3><p class="er-desc">Monthly CP contest. 5 problems, 3 hours, endless glory. All ratings welcome.</p></div></div>
+          <div class="er-right"><span class="er-badge contest">Contest</span><span class="er-date">Aug 28, 2025</span><span class="er-prize">Ratings + Prizes</span><a href="contact.html" class="er-cta">Join â†’</a></div>
+        </div>
+        <div class="event-row reveal" data-type="workshop">
+          <div class="er-left"><span class="er-num">03</span><div><h3 class="er-title">LLMs from Scratch</h3><p class="er-desc">Build a mini GPT. Transformers, attention, tokenization explained step by step.</p></div></div>
+          <div class="er-right"><span class="er-badge workshop">Workshop</span><span class="er-date">Sep 5, 2025</span><span class="er-prize">Free Entry</span><a href="contact.html" class="er-cta">RSVP â†’</a></div>
+        </div>
+        <div class="event-row reveal" data-type="talk">
+          <div class="er-left"><span class="er-num">04</span><div><h3 class="er-title">SDE at FAANG â€” AMA</h3><p class="er-desc">Live Q&amp;A with alumni who cracked Google, Meta, Apple. Insider tips on DSA &amp; career.</p></div></div>
+          <div class="er-right"><span class="er-badge talk">Talk</span><span class="er-date">Sep 20, 2025</span><span class="er-prize">Free for All</span><a href="contact.html" class="er-cta">RSVP â†’</a></div>
+        </div>
+        <div class="event-row reveal" data-type="workshop">
+          <div class="er-left"><span class="er-num">05</span><div><h3 class="er-title">System Design Bootcamp</h3><p class="er-desc">Design Netflix, Uber, Twitter from scratch. For SDE interviews and real-world thinking.</p></div></div>
+          <div class="er-right"><span class="er-badge workshop">Workshop</span><span class="er-date">Oct 3, 2025</span><span class="er-prize">Free Entry</span><a href="contact.html" class="er-cta">RSVP â†’</a></div>
+        </div>
+        <div class="event-row reveal" data-type="contest">
+          <div class="er-left"><span class="er-num">06</span><div><h3 class="er-title">CTF Challenge â€” CipherX</h3><p class="er-desc">Cybersecurity CTF. Web exploitation, reverse engineering, forensics, and crypto.</p></div></div>
+          <div class="er-right"><span class="er-badge contest">Contest</span><span class="er-date">Oct 11, 2025</span><span class="er-prize">â‚¹30,000</span><a href="contact.html" class="er-cta">Register â†’</a></div>
+        </div>
+        <div class="event-row reveal" data-type="talk">
+          <div class="er-left"><span class="er-num">07</span><div><h3 class="er-title">Research Paper Reading Club</h3><p class="er-desc">Weekly deep-dive into landmark AI/ML papers. Present, discuss, and absorb frontier research.</p></div></div>
+          <div class="er-right"><span class="er-badge talk">Talk</span><span class="er-date">Every Friday</span><span class="er-prize">Free</span><a href="contact.html" class="er-cta">Join â†’</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo" style="pointer-events:none"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></div>
+          <p>Premier Coding Community</p>
+        </div>
+        <div class="footer-cols">
+          <div class="fc"><h4>Navigate</h4><a href="about.html">About</a><a href="domains.html">Domains</a><a href="events.html">Events</a><a href="team.html">Team</a></div>
+          <div class="fc"><h4>Community</h4><a href="#">Discord</a><a href="#">GitHub</a><a href="#">Blog</a><a href="#">Newsletter</a></div>
+          <div class="fc"><h4>Resources</h4><a href="#">CP Roadmap</a><a href="#">ML Guide</a><a href="#">Interview Prep</a><a href="#">OSS Projects</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Â© 2025 CSI × Decoders. Built with <span class="heart">â™¥</span> and a lot of â˜•</span>
+        <span class="footer-mono">// Keep Coding, Keep Building</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    // Events filter
+    document.querySelectorAll('.ef-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.ef-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.event-row').forEach(row => {
+          if (filter === 'all' || row.dataset.type === filter) {
+            row.style.display = 'flex';
+          } else {
+            row.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+

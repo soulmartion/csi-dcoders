@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Domains — CSI × Decoders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li><li><a href="events.html">Events</a></li>
+        <li><a href="domains.html" class="nav-active">Domains</a></li><li><a href="summits.html">Summits</a></li>
+        <li><a href="team.html">Team</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right"><a href="contact.html" class="btn-nav-register">Register Now</a><button class="hamburger" id="hamburger"><span></span><span></span><span></span></button></div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="about.html">About</a><a href="events.html">Events</a><a href="domains.html">Domains</a>
+      <a href="summits.html">Summits</a><a href="team.html">Team</a><a href="contact.html">Contact</a>
+      <a href="contact.html" class="mobile-register">Register Now</a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg-text">DOMAINS</div>
+    <div class="container">
+      <p class="section-eyebrow reveal">// WHAT WE DO</p>
+      <h1 class="page-hero-title reveal">Our <em class="gold">Domains</em></h1>
+      <p class="page-hero-desc reveal">Six cutting-edge domains. Infinite possibilities. Find your passion and go deep.</p>
+    </div>
+  </div>
+
+  <!-- DOMAIN DETAIL CARDS -->
+  <section class="section">
+    <div class="container">
+      <div class="domain-detail-list">
+
+        <div class="domain-detail-card reveal">
+          <div class="ddc-header">
+            <div class="ddc-icon">ðŸ†</div>
+            <div>
+              <div class="ddc-num">Domain 01</div>
+              <h2 class="ddc-title">Competitive Programming</h2>
+            </div>
+          </div>
+          <div class="ddc-body">
+            <p>Train for ICPC, Codeforces, AtCoder, and LeetCode. Weekly contests, editorial discussions, and coaching from ICPC world finalists. We run one of the most rigorous CP training programs in the country â€” and it shows in our rankings.</p>
+            <div class="ddc-highlights">
+              <div class="ddc-h-item"><span class="ddc-h-num">12</span><span class="ddc-h-lbl">ICPC Regionalists</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">3</span><span class="ddc-h-lbl">CF Grandmasters</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">50+</span><span class="ddc-h-lbl">Weekly Sessions</span></div>
+            </div>
+            <div class="ddc-tags"><span>C++</span><span>Algorithms</span><span>Data Structures</span><span>Graph Theory</span><span>DP</span><span>Math</span></div>
+          </div>
+        </div>
+
+        <div class="domain-detail-card reveal">
+          <div class="ddc-header">
+            <div class="ddc-icon">ðŸ¤–</div>
+            <div>
+              <div class="ddc-num">Domain 02</div>
+              <h2 class="ddc-title">Artificial Intelligence & ML</h2>
+            </div>
+          </div>
+          <div class="ddc-body">
+            <p>Deep learning, NLP, computer vision, reinforcement learning â€” build real ML pipelines and publish research at top conferences including NeurIPS, ICML, and ICLR. Our members have interned at DeepMind, OpenAI, and top research labs worldwide.</p>
+            <div class="ddc-highlights">
+              <div class="ddc-h-item"><span class="ddc-h-num">8</span><span class="ddc-h-lbl">Published Papers</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">15+</span><span class="ddc-h-lbl">GSoC Selections</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">5</span><span class="ddc-h-lbl">DeepMind Interns</span></div>
+            </div>
+            <div class="ddc-tags"><span>PyTorch</span><span>LLMs</span><span>Computer Vision</span><span>NLP</span><span>RL</span><span>CUDA</span></div>
+          </div>
+        </div>
+
+        <div class="domain-detail-card reveal">
+          <div class="ddc-header">
+            <div class="ddc-icon">ðŸŒ</div>
+            <div>
+              <div class="ddc-num">Domain 03</div>
+              <h2 class="ddc-title">Full Stack Development</h2>
+            </div>
+          </div>
+          <div class="ddc-body">
+            <p>From zero to production â€” React, Next.js, Node.js, databases, CI/CD, and cloud deployment. We build and deploy real-world applications used by thousands of users. Our projects have been acquired by startups and featured in tech publications.</p>
+            <div class="ddc-highlights">
+              <div class="ddc-h-item"><span class="ddc-h-num">20+</span><span class="ddc-h-lbl">Live Projects</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">100K+</span><span class="ddc-h-lbl">Users Served</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">5</span><span class="ddc-h-lbl">Acquired Products</span></div>
+            </div>
+            <div class="ddc-tags"><span>React</span><span>Next.js</span><span>Node.js</span><span>AWS</span><span>Docker</span><span>PostgreSQL</span></div>
+          </div>
+        </div>
+
+        <div class="domain-detail-card reveal">
+          <div class="ddc-header">
+            <div class="ddc-icon">ðŸ”</div>
+            <div>
+              <div class="ddc-num">Domain 04</div>
+              <h2 class="ddc-title">Cybersecurity</h2>
+            </div>
+          </div>
+          <div class="ddc-body">
+            <p>CTF competitions, ethical hacking workshops, red team exercises, and bug bounty programs. Our security team ranks in the global top 200 on Hack The Box and has reported critical vulnerabilities to major companies.</p>
+            <div class="ddc-highlights">
+              <div class="ddc-h-item"><span class="ddc-h-num">Top 200</span><span class="ddc-h-lbl">Global HTB Rank</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">30+</span><span class="ddc-h-lbl">CVEs Reported</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">â‚¹15L+</span><span class="ddc-h-lbl">Bug Bounties</span></div>
+            </div>
+            <div class="ddc-tags"><span>CTF</span><span>Pentesting</span><span>OSINT</span><span>Web Security</span><span>Reverse Engineering</span></div>
+          </div>
+        </div>
+
+        <div class="domain-detail-card reveal">
+          <div class="ddc-header">
+            <div class="ddc-icon">âš™ï¸</div>
+            <div>
+              <div class="ddc-num">Domain 05</div>
+              <h2 class="ddc-title">Systems & Operating Systems</h2>
+            </div>
+          </div>
+          <div class="ddc-body">
+            <p>Low-level programming, kernel development, compilers, and distributed systems. For those who want to understand computing at its deepest level. We've contributed patches to the Linux kernel and built custom OS kernels from scratch.</p>
+            <div class="ddc-highlights">
+              <div class="ddc-h-item"><span class="ddc-h-num">3</span><span class="ddc-h-lbl">Linux Patches</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">2</span><span class="ddc-h-lbl">Custom OSes</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">10+</span><span class="ddc-h-lbl">Compilers Built</span></div>
+            </div>
+            <div class="ddc-tags"><span>C</span><span>Rust</span><span>Assembly</span><span>Linux</span><span>LLVM</span><span>eBPF</span></div>
+          </div>
+        </div>
+
+        <div class="domain-detail-card reveal">
+          <div class="ddc-header">
+            <div class="ddc-icon">ðŸ“±</div>
+            <div>
+              <div class="ddc-num">Domain 06</div>
+              <h2 class="ddc-title">Open Source</h2>
+            </div>
+          </div>
+          <div class="ddc-body">
+            <p>We contribute to major OSS projects and mentor students through GSoC, Outreachy, and other programs. Our members have been accepted into GSoC every year since 2014 and maintain popular open-source repositories with thousands of GitHub stars.</p>
+            <div class="ddc-highlights">
+              <div class="ddc-h-item"><span class="ddc-h-num">12yr</span><span class="ddc-h-lbl">GSoC Streak</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">50K+</span><span class="ddc-h-lbl">GitHub Stars</span></div>
+              <div class="ddc-h-item"><span class="ddc-h-num">200+</span><span class="ddc-h-lbl">PRs Merged</span></div>
+            </div>
+            <div class="ddc-tags"><span>GitHub</span><span>GSoC</span><span>Outreachy</span><span>npm</span><span>PyPI</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand"><div class="nav-logo" style="pointer-events:none"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></div><p>Premier Coding Community</p></div>
+        <div class="footer-cols">
+          <div class="fc"><h4>Navigate</h4><a href="about.html">About</a><a href="domains.html">Domains</a><a href="events.html">Events</a><a href="team.html">Team</a></div>
+          <div class="fc"><h4>Community</h4><a href="#">Discord</a><a href="#">GitHub</a><a href="#">Blog</a><a href="#">Newsletter</a></div>
+          <div class="fc"><h4>Resources</h4><a href="#">CP Roadmap</a><a href="#">ML Guide</a><a href="#">Interview Prep</a><a href="#">OSS Projects</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>Â© 2025 CSI × Decoders. Built with <span class="heart">â™¥</span> and a lot of â˜•</span><span class="footer-mono">// Keep Coding, Keep Building</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+

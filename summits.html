@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Summits — CSI × Decoders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li><li><a href="events.html">Events</a></li>
+        <li><a href="domains.html">Domains</a></li><li><a href="summits.html" class="nav-active">Summits</a></li>
+        <li><a href="team.html">Team</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right"><a href="contact.html" class="btn-nav-register">Register Now</a><button class="hamburger" id="hamburger"><span></span><span></span><span></span></button></div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="about.html">About</a><a href="events.html">Events</a><a href="domains.html">Domains</a>
+      <a href="summits.html">Summits</a><a href="team.html">Team</a><a href="contact.html">Contact</a>
+      <a href="contact.html" class="mobile-register">Register Now</a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg-text">SUMMITS</div>
+    <div class="container">
+      <p class="section-eyebrow reveal">// FLAGSHIP PROGRAMMES</p>
+      <h1 class="page-hero-title reveal">Our <em class="gold">Summits</em></h1>
+      <p class="page-hero-desc reveal">Annual deep-dive gatherings for each domain â€” where experts, students, and industry leaders come together.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">// WHAT IS A SUMMIT?</p>
+      <div class="two-col-grid" style="margin-bottom:80px">
+        <div class="col-left">
+          <h2 class="section-heading reveal">Deep Dives,<br /><em class="gold">Not Just Talks.</em></h2>
+        </div>
+        <div class="col-right reveal">
+          <p class="body-text">Each CSI × Decoders Summit is a full-day flagship event dedicated to a specific domain. Unlike regular workshops, Summits bring together experts from industry and academia for immersive, high-signal sessions â€” keynotes, panels, live demos, and networking.</p>
+          <p class="body-text mt">Past speakers include engineers from Google DeepMind, researchers from top universities, and founders of unicorn startups. These aren't slides-and-Q&A sessions â€” they're experiences that change how you think about your field.</p>
+        </div>
+      </div>
+
+      <div class="summits-full-grid">
+        <div class="sfg-card reveal">
+          <div class="sfg-num">01</div>
+          <div class="sfg-icon">ðŸ†</div>
+          <h3>Competitive Programming Summit</h3>
+          <p>Train for ICPC, Codeforces, AtCoder. Coaching from world finalists. Live coding battles, editorial deep-dives, and a grand finale contest.</p>
+          <div class="sfg-meta"><span>ðŸ“… August 2025</span><span>ðŸ‘¥ 300 Attendees</span><span>ðŸ… â‚¹50,000 Prize</span></div>
+          <a href="contact.html" class="btn-outline-sm">Register â†’</a>
+        </div>
+        <div class="sfg-card reveal">
+          <div class="sfg-num">02</div>
+          <div class="sfg-icon">ðŸ¤–</div>
+          <h3>AI / ML Summit</h3>
+          <p>Exploring the frontiers of artificial intelligence and machine learning. Keynotes from NeurIPS authors, hands-on ML workshops, and a mini research symposium.</p>
+          <div class="sfg-meta"><span>ðŸ“… September 2025</span><span>ðŸ‘¥ 400 Attendees</span><span>ðŸŽ“ Certificates</span></div>
+          <a href="contact.html" class="btn-outline-sm">Register â†’</a>
+        </div>
+        <div class="sfg-card reveal">
+          <div class="sfg-num">03</div>
+          <div class="sfg-icon">ðŸŒ</div>
+          <h3>Full Stack Summit</h3>
+          <p>From idea to production in one day. Senior engineers from top companies share architecture patterns, scaling secrets, and real-world engineering wisdom.</p>
+          <div class="sfg-meta"><span>ðŸ“… October 2025</span><span>ðŸ‘¥ 250 Attendees</span><span>ðŸš€ Live Deploy</span></div>
+          <a href="contact.html" class="btn-outline-sm">Register â†’</a>
+        </div>
+        <div class="sfg-card reveal">
+          <div class="sfg-num">04</div>
+          <div class="sfg-icon">ðŸ”</div>
+          <h3>Cybersecurity Summit</h3>
+          <p>Ethical hacking, red team vs blue team battles, CTF tournament, and sessions on national cybersecurity policy. The most intense day in the calendar.</p>
+          <div class="sfg-meta"><span>ðŸ“… November 2025</span><span>ðŸ‘¥ 200 Attendees</span><span>ðŸ´ CTF Finals</span></div>
+          <a href="contact.html" class="btn-outline-sm">Register â†’</a>
+        </div>
+        <div class="sfg-card reveal">
+          <div class="sfg-num">05</div>
+          <div class="sfg-icon">âš™ï¸</div>
+          <h3>Systems & OS Summit</h3>
+          <p>Kernel hacking, distributed systems design, and compiler theory from first principles. Talks by Linux contributors and systems engineers at top tech firms.</p>
+          <div class="sfg-meta"><span>ðŸ“… December 2025</span><span>ðŸ‘¥ 150 Attendees</span><span>ðŸ’» Hands-on Labs</span></div>
+          <a href="contact.html" class="btn-outline-sm">Register â†’</a>
+        </div>
+        <div class="sfg-card reveal">
+          <div class="sfg-num">06</div>
+          <div class="sfg-icon">ðŸ“¡</div>
+          <h3>Open Source Summit</h3>
+          <p>GSoC success stories, OSS maintainer panels, contribution sprints, and live PR reviews. Igniting the open-source spirit in every developer.</p>
+          <div class="sfg-meta"><span>ðŸ“… January 2026</span><span>ðŸ‘¥ 350 Attendees</span><span>ðŸŒŸ PR Sprint</span></div>
+          <a href="contact.html" class="btn-outline-sm">Register â†’</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand"><div class="nav-logo" style="pointer-events:none"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></div><p>Premier Coding Community</p></div>
+        <div class="footer-cols">
+          <div class="fc"><h4>Navigate</h4><a href="about.html">About</a><a href="domains.html">Domains</a><a href="events.html">Events</a><a href="team.html">Team</a></div>
+          <div class="fc"><h4>Community</h4><a href="#">Discord</a><a href="#">GitHub</a><a href="#">Blog</a><a href="#">Newsletter</a></div>
+          <div class="fc"><h4>Resources</h4><a href="#">CP Roadmap</a><a href="#">ML Guide</a><a href="#">Interview Prep</a><a href="#">OSS Projects</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>Â© 2025 CSI × Decoders. Built with <span class="heart">â™¥</span> and a lot of â˜•</span><span class="footer-mono">// Keep Coding, Keep Building</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+

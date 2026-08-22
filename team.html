@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team — CSI × Decoders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" />
+        <div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li><li><a href="events.html">Events</a></li>
+        <li><a href="domains.html">Domains</a></li><li><a href="summits.html">Summits</a></li>
+        <li><a href="team.html" class="nav-active">Team</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right"><a href="contact.html" class="btn-nav-register">Register Now</a><button class="hamburger" id="hamburger"><span></span><span></span><span></span></button></div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="about.html">About</a><a href="events.html">Events</a><a href="domains.html">Domains</a>
+      <a href="summits.html">Summits</a><a href="team.html">Team</a><a href="contact.html">Contact</a>
+      <a href="contact.html" class="mobile-register">Register Now</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg-text">TEAM</div>
+    <div class="container">
+      <p class="section-eyebrow reveal">// THE BRAINS BEHIND IT</p>
+      <h1 class="page-hero-title reveal">Meet the <em class="gold">Minds</em></h1>
+      <p class="page-hero-desc reveal">Passionate, driven, extraordinary people who make CSI × Decoders what it is.</p>
+    </div>
+  </div>
+
+  <!-- ===== PRESIDENT ===== -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">// LEADERSHIP</p>
+      <h2 class="section-heading reveal">Club <em class="gold">President</em></h2>
+      <div class="president-card reveal">
+        <div class="president-avatar">AST</div>
+        <div class="president-info">
+          <span class="president-role">President — CSI × Decoders</span>
+          <h2 class="president-name">Abhay Shankar Tiwari</h2>
+          <p class="president-bio">
+            Visionary leader and the driving force behind CSI × Decoders. Abhay combines deep technical expertise
+            with outstanding leadership to build one of the most dynamic coding communities in the region.
+            Under his leadership, the club has grown exponentially — launching new initiatives, hosting national-level
+            events, and nurturing hundreds of talented developers.
+          </p>
+          <div class="president-tags">
+            <span>Leadership</span>
+            <span>Strategy</span>
+            <span>Full Stack</span>
+            <span>Community Building</span>
+          </div>
+          <div class="president-socials">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CORE COUNCIL ===== -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <p class="section-eyebrow reveal">// CORE COUNCIL</p>
+      <h2 class="section-heading reveal">Vice Presidents & <em class="gold">Secretaries</em></h2>
+      <div class="team-full-grid">
+        <div class="team-full-card reveal">
+          <div class="tfc-avatar">RV</div>
+          <div class="tfc-info">
+            <span class="tfc-role">Vice President</span>
+            <h3>Rohan Verma</h3>
+            <p class="tfc-bio">Full Stack Architect · Ex-SWE Google · Open Source Maintainer. Oversees all development projects and technical infrastructure.</p>
+            <div class="tfc-tags"><span>Full Stack</span><span>Open Source</span></div>
+          </div>
+          <div class="tfc-socials"><a href="#">GH</a><a href="#">TW</a><a href="#">LI</a></div>
+        </div>
+        <div class="team-full-card reveal">
+          <div class="tfc-avatar">PS</div>
+          <div class="tfc-info">
+            <span class="tfc-role">General Secretary</span>
+            <h3>Priya Sharma</h3>
+            <p class="tfc-bio">Published at NeurIPS · GSoC Mentor · Research Fellow. Handles operations, coordination, and club strategy.</p>
+            <div class="tfc-tags"><span>AI / ML</span><span>Research</span></div>
+          </div>
+          <div class="tfc-socials"><a href="#">GS</a><a href="#">GH</a><a href="#">LI</a></div>
+        </div>
+        <div class="team-full-card reveal">
+          <div class="tfc-avatar">SG</div>
+          <div class="tfc-info">
+            <span class="tfc-role">Joint Secretary</span>
+            <h3>Sneha Gupta</h3>
+            <p class="tfc-bio">CTF Champion · Top 50 global Hack The Box · Bug Bounty Hunter. Manages event planning and logistics.</p>
+            <div class="tfc-tags"><span>Cybersecurity</span><span>Events</span></div>
+          </div>
+          <div class="tfc-socials"><a href="#">HTB</a><a href="#">GH</a><a href="#">TW</a></div>
+        </div>
+        <div class="team-full-card reveal">
+          <div class="tfc-avatar">AK</div>
+          <div class="tfc-info">
+            <span class="tfc-role">Treasurer</span>
+            <h3>Arjun Kumar</h3>
+            <p class="tfc-bio">ICPC World Finalist · Codeforces Grandmaster. Manages club finances, sponsorships, and budgets.</p>
+            <div class="tfc-tags"><span>CP</span><span>Finance</span></div>
+          </div>
+          <div class="tfc-socials"><a href="#">CF</a><a href="#">GH</a><a href="#">LI</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH TEAM ===== -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <div class="team-section-header reveal">
+        <div class="tsh-icon">💻</div>
+        <div>
+          <p class="section-eyebrow">// DOMAIN — TECHNICAL</p>
+          <h2 class="section-heading" style="margin-bottom:0">Tech <em class="gold">Team</em></h2>
+        </div>
+      </div>
+      <p class="team-section-desc reveal">The builders, coders, and problem-solvers. They write the code that makes things happen.</p>
+      <div class="leads-grid">
+        <div class="lead-card reveal">
+          <div class="lc-av">MJ</div>
+          <div class="lc-info"><h4>Mihir Joshi</h4><span>Tech Lead</span><p>CF Candidate Master · Full Stack Dev</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">AT</div>
+          <div class="lc-info"><h4>Ananya Tiwari</h4><span>Backend Lead</span><p>ICLR Reviewer · Distributed Systems</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">KP</div>
+          <div class="lc-info"><h4>Karan Patel</h4><span>Frontend Lead</span><p>Ex-Stripe Engineer · OSS Author</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">VS</div>
+          <div class="lc-info"><h4>Varun Sinha</h4><span>Systems Lead</span><p>Linux Kernel Contributor · Rust Dev</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">NA</div>
+          <div class="lc-info"><h4>Neha Agarwal</h4><span>Security Lead</span><p>HTB Top 100 · Bug Bounty Expert</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">DR</div>
+          <div class="lc-info"><h4>Deepa Rao</h4><span>AI/ML Lead</span><p>GSoC '24 · PyTorch Researcher</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL TEAM ===== -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <div class="team-section-header reveal">
+        <div class="tsh-icon">📣</div>
+        <div>
+          <p class="section-eyebrow">// DOMAIN — SOCIAL MEDIA</p>
+          <h2 class="section-heading" style="margin-bottom:0">Social <em class="gold">Team</em></h2>
+        </div>
+      </div>
+      <p class="team-section-desc reveal">The voice of CSI × Decoders. They craft content, grow our community, and keep the world updated.</p>
+      <div class="leads-grid">
+        <div class="lead-card reveal">
+          <div class="lc-av">RP</div>
+          <div class="lc-info"><h4>Riya Pandey</h4><span>Social Media Head</span><p>Content Strategist · 50K+ reach</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">SB</div>
+          <div class="lc-info"><h4>Shubham Bajpai</h4><span>Instagram Lead</span><p>Reels Creator · Community Manager</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">AM</div>
+          <div class="lc-info"><h4>Ayesha Mirza</h4><span>LinkedIn Lead</span><p>Professional Branding · 10K+ followers</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">VT</div>
+          <div class="lc-info"><h4>Vikram Thakur</h4><span>Twitter / X Lead</span><p>Tech Writer · Viral Threads</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">NK</div>
+          <div class="lc-info"><h4>Nidhi Kapoor</h4><span>Content Writer</span><p>Blogs · Newsletters · Copywriter</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">PT</div>
+          <div class="lc-info"><h4>Pranav Tripathi</h4><span>Video & Reels</span><p>Video Editor · Short-form Creator</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESIGN TEAM ===== -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <div class="team-section-header reveal">
+        <div class="tsh-icon">🎨</div>
+        <div>
+          <p class="section-eyebrow">// DOMAIN — CREATIVE</p>
+          <h2 class="section-heading" style="margin-bottom:0">Design <em class="gold">Team</em></h2>
+        </div>
+      </div>
+      <p class="team-section-desc reveal">The visual thinkers. They craft every poster, banner, and pixel that represents CSI × Decoders.</p>
+      <div class="leads-grid">
+        <div class="lead-card reveal">
+          <div class="lc-av">DM</div>
+          <div class="lc-info"><h4>Divya Mishra</h4><span>Design Head</span><p>UI/UX Designer · Figma Expert</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">RS</div>
+          <div class="lc-info"><h4>Rahul Shukla</h4><span>Graphic Designer</span><p>Illustrator · Brand Identity</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">TS</div>
+          <div class="lc-info"><h4>Tanya Singh</h4><span>Motion Designer</span><p>After Effects · Lottie Animations</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">AC</div>
+          <div class="lc-info"><h4>Aman Chauhan</h4><span>Web Designer</span><p>Webflow · Framer · CSS Art</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">SY</div>
+          <div class="lc-info"><h4>Sakshi Yadav</h4><span>Poster Designer</span><p>Adobe Suite · Event Branding</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">KJ</div>
+          <div class="lc-info"><h4>Kartik Jain</h4><span>Photography Lead</span><p>Event Photography · Photo Editing</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PR TEAM ===== -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <div class="team-section-header reveal">
+        <div class="tsh-icon">🤝</div>
+        <div>
+          <p class="section-eyebrow">// DOMAIN — PUBLIC RELATIONS</p>
+          <h2 class="section-heading" style="margin-bottom:0">PR <em class="gold">Team</em></h2>
+        </div>
+      </div>
+      <p class="team-section-desc reveal">The relationship builders. They connect us with sponsors, colleges, media, and industry partners.</p>
+      <div class="leads-grid">
+        <div class="lead-card reveal">
+          <div class="lc-av">AS</div>
+          <div class="lc-info"><h4>Ankit Srivastava</h4><span>PR Head</span><p>Sponsorship Deals · Industry Relations</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">MK</div>
+          <div class="lc-info"><h4>Meghna Kulkarni</h4><span>Outreach Lead</span><p>College Network · Partnership Builder</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">RG</div>
+          <div class="lc-info"><h4>Rohit Gupta</h4><span>Sponsorship Lead</span><p>Corporate Relations · Brand Deals</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">PD</div>
+          <div class="lc-info"><h4>Pooja Dubey</h4><span>Media Relations</span><p>Press Coverage · Event Publicity</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">SN</div>
+          <div class="lc-info"><h4>Sahil Nair</h4><span>Alumni Relations</span><p>Alumni Network · Mentorship Coord.</p></div>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lc-av">IT</div>
+          <div class="lc-info"><h4>Isha Tandon</h4><span>Event Manager</span><p>Logistics · Venue · Coordination</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ALUMNI ===== -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <p class="section-eyebrow reveal">// WHERE THEY WENT</p>
+      <h2 class="section-heading reveal">Our <em class="gold">Alumni</em></h2>
+      <div class="alumni-grid">
+        <div class="alumni-card reveal"><span class="alumni-company">Google</span><span class="alumni-count">42 alumni</span></div>
+        <div class="alumni-card reveal"><span class="alumni-company">Meta</span><span class="alumni-count">28 alumni</span></div>
+        <div class="alumni-card reveal"><span class="alumni-company">DeepMind</span><span class="alumni-count">12 alumni</span></div>
+        <div class="alumni-card reveal"><span class="alumni-company">Apple</span><span class="alumni-count">18 alumni</span></div>
+        <div class="alumni-card reveal"><span class="alumni-company">Jane Street</span><span class="alumni-count">15 alumni</span></div>
+        <div class="alumni-card reveal"><span class="alumni-company">Stripe</span><span class="alumni-count">20 alumni</span></div>
+        <div class="alumni-card reveal"><span class="alumni-company">OpenAI</span><span class="alumni-count">8 alumni</span></div>
+        <div class="alumni-card reveal"><span class="alumni-company">Startups</span><span class="alumni-count">57 founders</span></div>
+      </div>
+      <p class="alumni-note reveal">And 200+ more at top companies across the globe.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo" style="pointer-events:none">
+            <img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" />
+            <div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div>
+          </div>
+          <p>Computer Society of India × Decoders</p>
+        </div>
+        <div class="footer-cols">
+          <div class="fc"><h4>Navigate</h4><a href="about.html">About</a><a href="domains.html">Domains</a><a href="events.html">Events</a><a href="team.html">Team</a></div>
+          <div class="fc"><h4>Community</h4><a href="#">Discord</a><a href="#">GitHub</a><a href="#">Blog</a><a href="#">Newsletter</a></div>
+          <div class="fc"><h4>Resources</h4><a href="#">CP Roadmap</a><a href="#">ML Guide</a><a href="#">Interview Prep</a><a href="#">OSS Projects</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 CSI × Decoders. Built with <span class="heart">♥</span> and a lot of ☕</span>
+        <span class="footer-mono">// Keep Coding, Keep Building</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

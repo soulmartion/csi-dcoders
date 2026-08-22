@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — CSI × Decoders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" />
+        <div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html" class="nav-active">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="summits.html">Summits</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="contact.html" class="btn-nav-register">Register Now</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="about.html">About</a><a href="events.html">Events</a><a href="domains.html">Domains</a>
+      <a href="summits.html">Summits</a><a href="team.html">Team</a><a href="contact.html">Contact</a>
+      <a href="contact.html" class="mobile-register">Register Now</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg-text">ABOUT</div>
+    <div class="container">
+      <p class="section-eyebrow reveal">// WHO WE ARE</p>
+      <h1 class="page-hero-title reveal">About <em class="gold">CSI × Decoders</em></h1>
+      <p class="page-hero-desc reveal">A community of passionate developers, problem-solvers, and tech enthusiasts who live and breathe code.</p>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section class="section">
+    <div class="container">
+      <div class="two-col-grid">
+        <div class="col-left">
+          <p class="section-eyebrow reveal">// OUR STORY</p>
+          <h2 class="section-heading reveal">We Don't Just Code.<br /><em class="gold">We Build the Future.</em></h2>
+        </div>
+        <div class="col-right reveal">
+          <p class="body-text">CSI × Decoders is the premier coding and technology club â€” a community of passionate developers, problem-solvers, and tech enthusiasts who live and breathe code. From late-night hackathons to algorithm marathons, from open-source contributions to cutting-edge AI research â€” we do it all.</p>
+          <p class="body-text mt">Founded in 2010, CSI × Decoders has grown to become the most sought-after technical community in the country. Our alumni work at Google, Meta, DeepMind, top quant firms, and have founded some of the most exciting startups in the tech ecosystem.</p>
+          <p class="body-text mt">CSI × Decoders is where curiosity meets capability. Join us and be part of a legacy that has produced world-class engineers, researchers, and entrepreneurs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION / VALUES -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <p class="section-eyebrow reveal">// WHAT DRIVES US</p>
+      <h2 class="section-heading reveal">Our <em class="gold">Values</em></h2>
+      <div class="feature-grid">
+        <div class="feature-block reveal">
+          <div class="fb-num">01</div>
+          <h3 class="fb-title">Lightning Fast</h3>
+          <p class="fb-desc">We move at startup speed â€” ideate, build, ship. No red tape, just pure execution and relentless momentum.</p>
+        </div>
+        <div class="feature-block reveal">
+          <div class="fb-num">02</div>
+          <h3 class="fb-title">Excellence First</h3>
+          <p class="fb-desc">We don't do mediocre. Every line of code, every event, every interaction is held to the highest standard.</p>
+        </div>
+        <div class="feature-block reveal">
+          <div class="fb-num">03</div>
+          <h3 class="fb-title">Community Over Ego</h3>
+          <p class="fb-desc">Your wins are our wins. We mentor each other, share knowledge freely, and lift everyone up together.</p>
+        </div>
+        <div class="feature-block reveal">
+          <div class="fb-num">04</div>
+          <h3 class="fb-title">Real Impact</h3>
+          <p class="fb-desc">We build products, contribute to OSS, and ship projects used by thousands. Theory is just the starting point.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE OFFER -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <p class="section-eyebrow reveal">// WHAT YOU GET</p>
+      <h2 class="section-heading reveal">Why Join <em class="gold">CSI × Decoders?</em></h2>
+      <div class="offer-grid">
+        <div class="offer-card reveal">
+          <div class="oc-icon">ðŸ†</div>
+          <h3>World-class Mentorship</h3>
+          <p>Learn from ICPC finalists, Codeforces grandmasters, NeurIPS authors, and Google SWEs who were once where you are now.</p>
+        </div>
+        <div class="offer-card reveal">
+          <div class="oc-icon">ðŸŒ</div>
+          <h3>Global Network</h3>
+          <p>Alumni at Google, Meta, Apple, DeepMind, Jane Street, Quant firms, and top-funded startups. A network that opens every door.</p>
+        </div>
+        <div class="offer-card reveal">
+          <div class="oc-icon">ðŸš€</div>
+          <h3>Hands-on Projects</h3>
+          <p>Build real products from day one. Contribute to open source, ship internal tools, and create impact at scale.</p>
+        </div>
+        <div class="offer-card reveal">
+          <div class="oc-icon">ðŸŽ“</div>
+          <h3>Career Launchpad</h3>
+          <p>Mock interviews, resume reviews, referrals, and insider prep for FAANG, quant firms, and elite research labs.</p>
+        </div>
+        <div class="offer-card reveal">
+          <div class="oc-icon">ðŸ“š</div>
+          <h3>Curated Learning</h3>
+          <p>Structured roadmaps for CP, AI/ML, web dev, security, and systems. No fluff â€” just exactly what you need.</p>
+        </div>
+        <div class="offer-card reveal">
+          <div class="oc-icon">ðŸ”¥</div>
+          <h3>Premium Events</h3>
+          <p>â‚¹2L+ hackathons, expert AMAs, research workshops, and the legendary annual CSI × Decoders Summit â€” all under one roof.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAGS -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <p class="section-eyebrow reveal">// OUR TECH STACK</p>
+      <h2 class="section-heading reveal">What We <em class="gold">Work With</em></h2>
+      <div class="tags-cloud reveal">
+        <span class="pill">C++</span><span class="pill">Python</span><span class="pill">Rust</span><span class="pill">Go</span>
+        <span class="pill">React</span><span class="pill">Next.js</span><span class="pill">Node.js</span><span class="pill">Docker</span>
+        <span class="pill">Kubernetes</span><span class="pill">AWS</span><span class="pill">PyTorch</span><span class="pill">TensorFlow</span>
+        <span class="pill">LLMs</span><span class="pill">Linux</span><span class="pill">Git</span><span class="pill">PostgreSQL</span>
+        <span class="pill">Redis</span><span class="pill">GraphQL</span><span class="pill">WebAssembly</span><span class="pill">CUDA</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo" style="pointer-events:none"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></div>
+          <p>Premier Coding Community</p>
+        </div>
+        <div class="footer-cols">
+          <div class="fc"><h4>Navigate</h4><a href="about.html">About</a><a href="domains.html">Domains</a><a href="events.html">Events</a><a href="team.html">Team</a></div>
+          <div class="fc"><h4>Community</h4><a href="#">Discord</a><a href="#">GitHub</a><a href="#">Blog</a><a href="#">Newsletter</a></div>
+          <div class="fc"><h4>Resources</h4><a href="#">CP Roadmap</a><a href="#">ML Guide</a><a href="#">Interview Prep</a><a href="#">OSS Projects</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Â© 2025 CSI × Decoders. Built with <span class="heart">â™¥</span> and a lot of â˜•</span>
+        <span class="footer-mono">// Keep Coding, Keep Building</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+

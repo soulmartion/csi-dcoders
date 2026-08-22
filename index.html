@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSI x Decoders | Premier Coding Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" />
+        <div class="logo-text-wrap">
+          <span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span>
+          <span class="logo-tag">'26</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="summits.html">Summits</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="contact.html" class="btn-nav-register">Register Now</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="domains.html">Domains</a>
+      <a href="summits.html">Summits</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="mobile-register">Register Now</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">DECODERS</div>
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Computer Society of India × Decoders · Est. 2010</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line title-line-1">Where Code</span>
+        <span class="title-line title-line-2 italic-gold">Meets Vision</span>
+      </h1>
+      <p class="hero-desc">
+        Asia's finest coding community — forging the next generation of<br />
+        engineers, researchers, and innovators.
+      </p>
+      <div class="hero-actions">
+        <a href="events.html" class="btn-primary-hero">Explore Events</a>
+        <a href="about.html" class="btn-outline-hero">Learn More</a>
+      </div>
+      <div class="countdown-wrap">
+        <div class="countdown-label">Next Event Begins In</div>
+        <div class="countdown-timer">
+          <div class="countdown-unit"><span class="cdt-num" id="cd-days">00</span><span class="cdt-label">Days</span></div>
+          <span class="cdt-sep">:</span>
+          <div class="countdown-unit"><span class="cdt-num" id="cd-hours">00</span><span class="cdt-label">Hours</span></div>
+          <span class="cdt-sep">:</span>
+          <div class="countdown-unit"><span class="cdt-num" id="cd-mins">00</span><span class="cdt-label">Mins</span></div>
+          <span class="cdt-sep">:</span>
+          <div class="countdown-unit"><span class="cdt-num" id="cd-secs">00</span><span class="cdt-label">Secs</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats-bar">
+      <div class="stat-block"><span class="stat-n" data-target="500">0</span><span class="stat-plus">+</span><span class="stat-l">Members</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat-block"><span class="stat-n" data-target="80">0</span><span class="stat-plus">+</span><span class="stat-l">Events</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat-block"><span class="stat-n" data-target="12">0</span><span class="stat-plus">+</span><span class="stat-l">Years</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat-block"><span class="stat-n" data-target="200">0</span><span class="stat-plus">+</span><span class="stat-l">Alumni at Top Companies</span></div>
+    </div>
+    <div class="scroll-cue"><div class="scroll-cue-line"></div><span>Scroll to explore</span></div>
+  </section>
+
+  <!-- QUICK LINKS -->
+  <section class="section quick-links-section">
+    <div class="container">
+      <p class="section-eyebrow reveal">// EXPLORE</p>
+      <h2 class="section-heading reveal">What's Inside <em class="gold">CSI × Decoders</em></h2>
+      <div class="ql-grid">
+        <a href="about.html" class="ql-card reveal"><span class="ql-num">01</span><span class="ql-icon">🏛️</span><h3>About Us</h3><p>Our story, mission, and the values that drive us forward every day.</p><span class="ql-arrow">→</span></a>
+        <a href="events.html" class="ql-card reveal"><span class="ql-num">02</span><span class="ql-icon">⚡</span><h3>Events</h3><p>Hackathons, contests, workshops, and AMAs. Something for everyone.</p><span class="ql-arrow">→</span></a>
+        <a href="domains.html" class="ql-card reveal"><span class="ql-num">03</span><span class="ql-icon">🔬</span><h3>Domains</h3><p>CP, AI/ML, Web Dev, Cybersecurity, Systems, Open Source.</p><span class="ql-arrow">→</span></a>
+        <a href="summits.html" class="ql-card reveal"><span class="ql-num">04</span><span class="ql-icon">🏔️</span><h3>Summits</h3><p>Our flagship programmes — deep-dive gatherings for each domain.</p><span class="ql-arrow">→</span></a>
+        <a href="team.html" class="ql-card reveal"><span class="ql-num">05</span><span class="ql-icon">👥</span><h3>Team</h3><p>Meet the minds behind CSI × Decoders — passionate, driven, extraordinary.</p><span class="ql-arrow">→</span></a>
+        <a href="contact.html" class="ql-card reveal"><span class="ql-num">06</span><span class="ql-icon">📬</span><h3>Contact</h3><p>Join us, drop a message, or find us on Discord and GitHub.</p><span class="ql-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo" style="pointer-events:none">
+            <img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" />
+            <div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div>
+          </div>
+          <p>Computer Society of India × Decoders</p>
+        </div>
+        <div class="footer-cols">
+          <div class="fc"><h4>Navigate</h4><a href="about.html">About</a><a href="domains.html">Domains</a><a href="events.html">Events</a><a href="team.html">Team</a></div>
+          <div class="fc"><h4>Community</h4><a href="#">Discord</a><a href="#">GitHub</a><a href="#">Blog</a><a href="#">Newsletter</a></div>
+          <div class="fc"><h4>Resources</h4><a href="#">CP Roadmap</a><a href="#">ML Guide</a><a href="#">Interview Prep</a><a href="#">OSS Projects</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 CSI × Decoders. Built with <span class="heart">♥</span> and a lot of ☕</span>
+        <span class="footer-mono">// Keep Coding, Keep Building</span>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

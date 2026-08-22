@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — CSI × Decoders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li><li><a href="events.html">Events</a></li>
+        <li><a href="domains.html">Domains</a></li><li><a href="summits.html">Summits</a></li>
+        <li><a href="team.html">Team</a></li><li><a href="contact.html" class="nav-active">Contact</a></li>
+      </ul>
+      <div class="nav-right"><a href="contact.html" class="btn-nav-register">Register Now</a><button class="hamburger" id="hamburger"><span></span><span></span><span></span></button></div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="about.html">About</a><a href="events.html">Events</a><a href="domains.html">Domains</a>
+      <a href="summits.html">Summits</a><a href="team.html">Team</a><a href="contact.html">Contact</a>
+      <a href="contact.html" class="mobile-register">Register Now</a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg-text">CONTACT</div>
+    <div class="container">
+      <p class="section-eyebrow reveal">// GET IN TOUCH</p>
+      <h1 class="page-hero-title reveal">Join the <em class="gold">Revolution</em></h1>
+      <p class="page-hero-desc reveal">Be part of the most passionate coding community. We'd love to hear from you.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT GRID -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Connect With Us</h3>
+          <div class="ci-links">
+            <a href="mailto:CSI × Decoders@club.ac.in" class="ci-link">
+              <span class="ci-ico">ðŸ“§</span>
+              <div><span class="ci-lbl">Email</span><span class="ci-val">CSI × Decoders@club.ac.in</span></div>
+            </a>
+            <a href="#" class="ci-link">
+              <span class="ci-ico">ðŸ’¬</span>
+              <div><span class="ci-lbl">Discord</span><span class="ci-val">discord.gg/CSI × Decoders-club</span></div>
+            </a>
+            <a href="#" class="ci-link">
+              <span class="ci-ico">ðŸ™</span>
+              <div><span class="ci-lbl">GitHub</span><span class="ci-val">github.com/CSI × Decoders-club</span></div>
+            </a>
+            <a href="#" class="ci-link">
+              <span class="ci-ico">ðŸ“¸</span>
+              <div><span class="ci-lbl">Instagram</span><span class="ci-val">@CSI × Decoders.club</span></div>
+            </a>
+            <a href="#" class="ci-link">
+              <span class="ci-ico">ðŸ¦</span>
+              <div><span class="ci-lbl">Twitter / X</span><span class="ci-val">@CSI × Decodersclub</span></div>
+            </a>
+            <a href="#" class="ci-link">
+              <span class="ci-ico">ðŸ’¼</span>
+              <div><span class="ci-lbl">LinkedIn</span><span class="ci-val">CSI × Decoders</span></div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+          <h3>Drop a Message</h3>
+          <div class="cf-group"><input type="text" placeholder="Your Full Name" required /></div>
+          <div class="cf-group"><input type="email" placeholder="Your Email" required /></div>
+          <div class="cf-group"><input type="text" placeholder="Your College / Organization" /></div>
+          <div class="cf-group">
+            <select>
+              <option value="">Interested In...</option>
+              <option>Competitive Programming</option>
+              <option>AI / ML</option>
+              <option>Full Stack Dev</option>
+              <option>Cybersecurity</option>
+              <option>Open Source</option>
+              <option>Systems & OS</option>
+              <option>Event Registration</option>
+              <option>Sponsorship / Partnership</option>
+            </select>
+          </div>
+          <div class="cf-group"><textarea placeholder="Your Message" rows="5"></textarea></div>
+          <button type="submit" class="btn-primary-hero full">Send Message <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" style="border-top:1px solid var(--border-dim)">
+    <div class="container">
+      <p class="section-eyebrow reveal">// COMMON QUESTIONS</p>
+      <h2 class="section-heading reveal">FAQs</h2>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <div class="faq-q">Who can join CSI × Decoders?</div>
+          <div class="faq-a">Any student passionate about coding can join. We welcome freshers to final-year students, regardless of their current skill level. Curiosity and commitment are all you need.</div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q">Is there a membership fee?</div>
+          <div class="faq-a">Membership to CSI × Decoders is free. Some events and summits may have nominal registration fees, but all weekly sessions, mentorship, and resources are free for members.</div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q">How do I join a specific domain?</div>
+          <div class="faq-a">Fill the contact form above or join our Discord. Domains have their own onboarding sessions at the start of each semester. You can join multiple domains.</div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q">Can alumni stay connected?</div>
+          <div class="faq-a">Absolutely. Our alumni network is one of our greatest assets. Former members can stay on Discord, mentor current students, and speak at our summits and AMAs.</div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q">How can companies partner with CSI × Decoders?</div>
+          <div class="faq-a">We welcome sponsorships for our hackathons, summits, and events. Reach out at CSI × Decoders@club.ac.in with "Partnership" in the subject and we'll get back within 48 hours.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand"><div class="nav-logo" style="pointer-events:none"><img src="csi-logo.png" alt="CSI Logo" class="nav-logo-img" /><div class="logo-text-wrap"><span class="logo-main">CSI <span class="logo-x">×</span> Decoders</span><span class="logo-tag">'26</span></div></div><p>Premier Coding Community</p></div>
+        <div class="footer-cols">
+          <div class="fc"><h4>Navigate</h4><a href="about.html">About</a><a href="domains.html">Domains</a><a href="events.html">Events</a><a href="team.html">Team</a></div>
+          <div class="fc"><h4>Community</h4><a href="#">Discord</a><a href="#">GitHub</a><a href="#">Blog</a><a href="#">Newsletter</a></div>
+          <div class="fc"><h4>Resources</h4><a href="#">CP Roadmap</a><a href="#">ML Guide</a><a href="#">Interview Prep</a><a href="#">OSS Projects</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>Â© 2025 CSI × Decoders. Built with <span class="heart">â™¥</span> and a lot of â˜•</span><span class="footer-mono">// Keep Coding, Keep Building</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="toast">âœ… Message sent! We'll get back to you soon.</div>
+  <script src="script.js"></script>
+</body>
+</html>
+
